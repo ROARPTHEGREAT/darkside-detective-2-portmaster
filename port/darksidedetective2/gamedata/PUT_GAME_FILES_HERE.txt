@@ -1,0 +1,4 @@
+Copy your Windows copy of The Darkside Detective 2 here: the whole folder that holds TheDarksideDetective2.exe,
+TheDarksideDetective2_Data and MonoBleedingEdge (or a .zip of it). Then launch The Darkside Detective 2 from the
+Ports menu. The first launch builds the game on the handheld, once, and uses up the copy in this folder:
+keep your own copy on the PC. See ../README.md.

@@ -1,0 +1,20 @@
+# never commit game files, Unity files, saves or logs
+*.apk
+*.xapk
+*.obb
+*.port
+*.dat
+*.dll
+*.exe
+*.zip
+__pycache__/
+log.txt
+log.prev.txt
+patchlog.txt
+.setup_done
+saves/
+savedata/
+port/darksidedetective2/data/
+port/darksidedetective2/cache/
+port/darksidedetective2/gamedata/*
+!port/darksidedetective2/gamedata/*.txt
